@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Memory Game vs AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Memory Game vs AI</h1>
+
+  <div id="scoreboard">
+    <span>Player: <strong id="playerScore">0</strong></span>
+    <span>AI: <strong id="aiScore">0</strong></span>
+  </div>
+
+  <div id="difficulty">
+    <label>Difficulty:</label>
+    <select id="difficultySelect">
+      <option value="easy">Easy</option>
+      <option value="medium" selected>Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+  </div>
+
+  <div id="game"></div>
+
+  <button id="playAgainBtn" style="display:none;">Play Again</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
